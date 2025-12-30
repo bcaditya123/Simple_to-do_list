@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enhanced To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>✨To-Do List</h2>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Enter task">
+
+        <select id="category">
+            <option>Work</option>
+            <option>Study</option>
+            <option>Personal</option>
+        </select>
+
+        <input type="date" id="dueDate">
+
+        <select id="priority">
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+        </select>
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+    <p class="progress-text" id="progressText">0% Completed</p>
+
+    <!-- Analytics -->
+    <div class="analytics">
+        <span>Total: <b id="total">0</b></span>
+        <span>Completed: <b id="completed">0</b></span>
+        <span>Pending: <b id="pending">0</b></span>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
